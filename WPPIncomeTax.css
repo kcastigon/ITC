@@ -1,0 +1,88 @@
+
+.result-card {
+  background-color: #1a1a1a;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+.tax-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff;
+}
+
+.tax-table th, .tax-table td {
+  text-align: left;
+  padding: 8px 6px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.tax-table th {
+  color:#9dbff1;
+  width:50%;
+}
+
+#income {
+  width:100%;
+}
+
+@media (max-width:420px) {
+  .converter-box { width: 92%; padding: 16px }
+  .tax-table th, .tax-table td { font-size: 0.95rem }
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.button-group button,
+.btn-add,
+.btn-delete {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4A70A9;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+    flex: 1;
+    min-width: 120px;
+}
+
+.button-group button:hover,
+.btn-add:hover,
+.btn-delete:hover {
+    color: black;
+    background-color: #5a80c9;
+}
+
+.button-group button:active,
+.btn-add:active,
+.btn-delete:active {
+    transform: scale(0.98);
+}
+
+.back-button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4A70A9;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+    text-shadow: 0 0 10px #EFECE3, 0 0 20px #EFECE3, 0 0 30px #4A70A9;
+}
+
+.back-button:hover {
+    color: black;
+    background-color: #4A70A9;
+    text-shadow: 0 0 10px #8ab4f3, 0 0 20px #8ab4f3, 0 0 30px #8ab4f3;
+}

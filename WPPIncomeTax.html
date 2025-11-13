@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Income Tax Calculator</title>
+  <link rel="stylesheet" href="WPPConv.css">
+  <link rel="stylesheet" href="WPPIncomeTax.css">
+</head>
+<body>
+  <div class="converter-box" style="max-width:640px;margin:24px auto;padding:24px">
+    <h1 class="title">Income Tax Calculator</h1>
+
+    <div class="input-group">
+      <label for="income" style="color:white">Taxable Income (₱)</label>
+      <input type="number" id="income" min="0" step="0.01" value="0" />
+    </div>
+
+    <div class="button-group">
+      <button id="computeBtn">Compute Tax</button>
+      <button id="clearBtn" type="button">Clear</button>
+    </div>
+
+    <section id="result" class="result-card" aria-live="polite" style="margin-top:18px;display:none;">
+      <h2 style="color:white;margin:0 0 8px 0;">Tax Breakdown</h2>
+      <table class="tax-table">
+        <tbody>
+          <tr><th>Taxable Income</th><td id="rIncome"></td></tr>
+          <tr><th>Basic Tax</th><td id="rBasic"></td></tr>
+          <tr><th>Excess Over Bracket</th><td id="rExcess"></td></tr>
+          <tr><th>Rate on Excess</th><td id="rRate"></td></tr>
+          <tr><th>Total Income Tax</th><td id="rTotal"></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <p style="color:#ddd;margin-top:14px;font-size:0.9rem;">Note: Enter the taxable income and click Compute. Values formatted in PHP peso.</p>
+    <button class="back-button" onclick="window.location.href='index.html'">Back</button>
+  </div>
+
+  <script src="WPPIncomeTax.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+body {
+    margin: 0;
+    padding: 20px;
+    height: auto;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: radial-gradient(circle, #4A70A9 0%, #000000 80%);
+    font-family: Arial, sans-serif;
+}
+
+.payroll-container {
+    background-color: #121212;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 1000px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.title {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2em;
+    text-shadow: 0 0 10px #EFECE3, 0 0 20px #EFECE3, 0 0 30px #4A70A9;
+}
+
+h2 {
+    color: #9dbff1;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+/* Input and Delete Sections */
+.input-section,
+.delete-section {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #333;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    gap: 5px;
+}
+
+.form-group label {
+    color: white;
+    font-weight: bold;
+    font-size: 0.95em;
+}
+
+.form-group input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background-color: #0d0d0d;
+    color: white;
+    font-size: 1em;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #4A70A9;
+    box-shadow: 0 0 5px rgba(74, 112, 169, 0.5);
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-add,
+.btn-delete {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4A70A9;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+    flex: 1;
+}
+
+.btn-add:hover,
+.btn-delete:hover {
+    color: black;
+    background-color: #5a80c9;
+}
+
+.btn-add:active,
+.btn-delete:active {
+    transform: scale(0.98);
+}
+
+/* Table Section */
+.table-section {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    border: 1px solid #333;
+    overflow-x: auto;
+}
+
+.payroll-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    font-size: 0.95em;
+}
+
+.payroll-table thead {
+    background-color: #4A70A9;
+}
+
+.payroll-table th,
+.payroll-table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+.payroll-table th {
+    font-weight: bold;
+    color: white;
+}
+
+.payroll-table tbody tr:nth-child(even) {
+    background-color: #0d0d0d;
+}
+
+.payroll-table tbody tr:nth-child(odd) {
+    background-color: #1a1a1a;
+}
+
+.payroll-table tbody tr:hover {
+    background-color: #2a2a2a;
+}
+
+.payroll-table td {
+    color: #e0e0e0;
+}
+
+/* Empty message */
+.empty-message {
+    color: #999;
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+    display: none;
+}
+
+.empty-message.show {
+    display: block;
+}
+
+/* Back Button */
+.back-button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4A70A9;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+    text-shadow: 0 0 10px #EFECE3, 0 0 20px #EFECE3, 0 0 30px #4A70A9;
+}
+
+.back-button:hover {
+    color: black;
+    background-color: #4A70A9;
+    text-shadow: 0 0 10px #8ab4f3, 0 0 20px #8ab4f3, 0 0 30px #8ab4f3;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .payroll-container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .payroll-table {
+        font-size: 0.85em;
+    }
+
+    .payroll-table th,
+    .payroll-table td {
+        padding: 8px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .btn-add,
+    .btn-delete {
+        flex: none;
+    }
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payroll System</title>
+    <link rel="stylesheet" href="WPPPayroll.css">
+</head>
+<body>
+    <div class="payroll-container">
+        <h1 class="title">PAYROLL SYSTEM</h1>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <h2>Add Employee</h2>
+            <div class="form-group">
+                <label for="empName">Employee Name:</label>
+                <input type="text" id="empName" placeholder="Enter employee name">
+            </div>
+            <div class="form-group">
+                <label for="daysWorked">Days Worked:</label>
+                <input type="number" id="daysWorked" placeholder="Enter days worked" min="0">
+            </div>
+            <div class="form-group">
+                <label for="dailyRate">Daily Rate:</label>
+                <input type="number" id="dailyRate" placeholder="Enter daily rate" min="0" step="0.01">
+            </div>
+            <div class="form-group">
+                <label for="deductionAmount">Deduction Amount:</label>
+                <input type="number" id="deductionAmount" placeholder="Enter deduction amount" min="0" step="0.01">
+            </div>
+            <div class="button-group">
+                <button class="btn-add" onclick="addEmployee()">Add Employee</button>
+            </div>
+        </div>
+
+        <!-- Delete Section -->
+        <div class="delete-section">
+            <h2>Delete Employee</h2>
+            <div class="form-group">
+                <label for="lineNumber">Line Number to Delete:</label>
+                <input type="number" id="lineNumber" placeholder="Enter line number" min="1">
+            </div>
+            <div class="button-group">
+                <button class="btn-delete" onclick="deleteEmployee()">Delete Employee</button>
+            </div>
+        </div>
+
+        <!-- Payroll Table -->
+        <div class="table-section">
+            <h2>Payroll List</h2>
+            <table id="payrollTable" class="payroll-table">
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Employee Name</th>
+                        <th>Days Worked</th>
+                        <th>Daily Rate</th>
+                        <th>Gross Pay</th>
+                        <th>Deduction Amount</th>
+                        <th>Net Pay</th>
+                    </tr>
+                </thead>
+                <tbody id="payrollBody">
+                    <!-- Rows will be inserted here dynamically -->
+                </tbody>
+            </table>
+            <p id="emptyMessage" class="empty-message">No employees added yet.</p>
+        </div>
+
+        <button class="back-button" onclick="window.location.href='index.html'">Back</button>
+    </div>
+
+    <script src="WPPPayroll.js"></script>
+</body>
+</html>

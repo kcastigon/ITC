@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #4A70A9 0%, #000000 80%);
+    font-family: Arial, sans-serif;
+}
+
+.converter-box {
+    background-color: #121212;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.title {
+    color: white;
+    text-align: center;
+    margin-bottom: 15px;
+    
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input, select, button {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+input {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+select {
+    background-color: #9dbff1;
+    color: #112c54;
+}
+
+
+.input-group button {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #4A70A9;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.input-group button:hover {
+    color: black;
+    background-color: #4A70A9;
+}
+
+
+button {
+    background-color: transparent;
+}
+
+.result {
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-align: center;
+    margin-top: 5px;
+    text-shadow: 0 0 10px #EFECE3, 0 0 20px #EFECE3, 0 0 30px #4A70A9;
+}
+
+
+.back-button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4A70A9;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+    text-shadow: 0 0 10px #EFECE3, 0 0 20px #EFECE3, 0 0 30px #4A70A9;
+}
+
+.back-button:hover {
+    color: black;
+    background-color: #4A70A9;
+    text-shadow: 0 0 10px #8ab4f3, 0 0 20px #8ab4f3, 0 0 30px #8ab4f3;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Operations</title>
+    <link rel="stylesheet" href="WPPNumbers.css">
+</head>
+<body>
+    <div class="converter-box">
+        <h1 class="title">NUMBER TOOLS</h1>
+
+        <h2 class="title">1. nth Factorial</h2>
+        <div class="input-group">
+            <input type="number" id="factInput" placeholder="Enter n (integer >= 0)">
+            <button onclick="computeFactorial()">Compute Factorial</button>
+        </div>
+        <p class="result" id="factResult">Result: </p>
+
+        <h2 class="title">2. Sum of first n numbers</h2>
+        <div class="input-group">
+            <input type="number" id="sumInput" placeholder="Enter n (integer >= 1)">
+            <button onclick="computeSum()">Compute Sum</button>
+        </div>
+        <p class="result" id="sumResult">Result: </p>
+
+        <h2 class="title">3. Average of first n numbers</h2>
+        <div class="input-group">
+            <input type="number" id="avgInput" placeholder="Enter n (integer >= 1)">
+            <button onclick="computeAverage()">Compute Average</button>
+        </div>
+        <p class="result" id="avgResult">Result: </p>
+
+        <button class="back-button" onclick="window.location.href='index.html'">Back</button>
+    </div>
+
+    <script src="WPPNumbers.js"></script>
+</body>
+</html>

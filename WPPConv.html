@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter</title>
+    <link rel="stylesheet" href="WPPConv.css">
+</head>
+<body>
+    <div class="converter-box">
+        <h1 class="title">TEMPERATURE</h1>
+        <div class="input-group">
+            <input type="number" id="tempInput" placeholder="Enter value">
+            <select id="tempUnit">
+                <option value="cToF">Celsius to Fahrenheit</option>
+                <option value="fToC">Fahrenheit to Celsius</option>
+            </select>
+            <button onclick="convertTemperature()">Convert</button>
+        </div>
+        <p class="result" id="tempResult">Result: </p>
+
+        <h1 class="title">LENGTH</h1>
+        <div class="input-group">
+            <input type="number" id="lengthInput" placeholder="Enter value">
+            <select id="lengthUnit">
+                <option value="mToFt">Meters to Feet</option>
+                <option value="ftToM">Feet to Meters</option>
+            </select>
+            <button onclick="convertLength()">Convert</button>
+        </div>
+        <p class="result" id="lengthResult">Result: </p>
+    <button class="back-button" onclick="window.location.href='index.html'">Back</button>
+    </div>
+
+    <script src="WPPConv.js"></script>
+</body>
+</html>
